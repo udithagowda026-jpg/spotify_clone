@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spotify Clone</title>
+</head>
+<body>
+
+<h1>🎵 Simple Music Search</h1>
+
+<input type="text" id="songInput" placeholder="Enter song name">
+<button onclick="searchSong()">Search</button>
+
+<script>
+function searchSong() {
+    const query = document.getElementById("songInput").value;
+
+    if (!query) {
+        alert("Enter song name");
+        return;
+    }
+
+    // 🔥 Directly open YouTube search
+    const url = "https://www.youtube.com/results?search_query=" + encodeURIComponent(query);
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
